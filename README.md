@@ -10,8 +10,8 @@
 Prime Gaming 2027 - top gaming software, boosters and performance tools - 2027 edition.
 
 ## Repositories
-- [Prime-Aim-Lab-2027](https://github.com/Prime-Gaming-2027/Prime-Aim-Lab-2027)
-- [Prime-KovaaK-s-2027](https://github.com/Prime-Gaming-2027/Prime-KovaaK-s-2027)
+- [Prime-GTA-V-2027](https://github.com/Prime-Gaming-2027/Prime-GTA-V-2027)
+- [Prime-Red-Dead-Redemption-2-2027](https://github.com/Prime-Gaming-2027/Prime-Red-Dead-Redemption-2-2027)
 
 ## Contacts
 - Website: [macboost-labs-2027.netlify.app](https://macboost-labs-2027.netlify.app/)
